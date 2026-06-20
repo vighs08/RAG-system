@@ -1,43 +1,67 @@
-# Core RAG & LLM Integration
-langchain==0.1.9
-langchain-openai==0.0.8
-langchain-anthropic==0.1.8
-langchain-community==0.0.21
+# ============================================================
+# RAG Vulnerability Assessment System - Requirements
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# Python >= 3.10 recommended
+# ============================================================
 
-# Vector Database
-chromadb==0.4.24
-sentence-transformers==2.2.2
+# ----------------------------------------------------------
+# Core RAG & LangChain
+# ----------------------------------------------------------
+langchain>=0.1.9
+langchain-openai>=0.0.8
+langchain-anthropic>=0.1.8
+langchain-community>=0.0.21
 
-# LLM APIs
+# ----------------------------------------------------------
+# Vector Database & Embeddings
+# ----------------------------------------------------------
+chromadb>=0.4.24
+sentence-transformers>=2.2.2
+
+# ----------------------------------------------------------
+# LLM Provider SDKs
+# ----------------------------------------------------------
 openai>=1.3.9
 anthropic>=0.7.0
 google-generativeai>=0.3.0
 
+# ----------------------------------------------------------
 # Reranking
-rank-bm25==0.2.2
-cohere==4.47
+# ----------------------------------------------------------
+rank-bm25>=0.2.2
+cohere>=4.47
 
-# PDF Processing
+# ----------------------------------------------------------
+# PDF Processing & Report Generation
+# ----------------------------------------------------------
 pdfplumber>=0.10.3
 PyPDF2>=3.0.0
 reportlab>=4.0.0
 
-# Data Processing
+# ----------------------------------------------------------
+# Web API (Flask)
+# ----------------------------------------------------------
+flask>=3.0.0
+flask-cors>=4.0.0
+pydantic>=2.5.0
+Werkzeug>=3.0.0
+
+# ----------------------------------------------------------
+# Data & Numerics
+# ----------------------------------------------------------
 numpy>=1.24.0
-
-# API & Web
-flask==3.0.0
-flask-cors==4.0.0
-pydantic==2.5.0
-
-# Security & Validation
-python-dotenv>=1.0.0
 regex>=2024.0.0
 
-# Monitoring & Logging
-python-json-logger==2.0.7
-tenacity==8.2.3
+# ----------------------------------------------------------
+# HTTP & Utilities
+# ----------------------------------------------------------
+requests>=2.31.0
+tqdm>=4.66.1
+python-dotenv>=1.0.0
 
-# Utilities
-requests==2.31.0
-tqdm==4.66.1
+# ----------------------------------------------------------
+# Monitoring & Reliability
+# ----------------------------------------------------------
+python-json-logger>=2.0.7
+tenacity>=8.2.3

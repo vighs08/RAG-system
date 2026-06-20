@@ -1,25 +1,48 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
 
 # Virtual Environment
 .venv/
 venv/
+env/
 
-# ChromaDB / Vector DB
-data/vector_db_v2/
+# ChromaDB / Vector DB (large binary data)
 data/vector_db/
+data/vector_db_v2/
 data/vector_db_backup_*/
-# Ignore extracted/cached PDF corpora (too large for repo)
+
+# PDF knowledge-base documents (too large for repo - upload via Manage Docs UI)
 data/pdfs/
 uploads/
 
+# Root-level PDF files (reference documents - not tracked in git)
+*.pdf
 
-# Videos
+# Videos & recordings
 *.mp4
+*.mov
+*.avi
 
-# Environment Variables
+# Environment Variables (keep .env.example, not .env)
 .env
 
 # VS Code
 .vscode/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / generated scripts
+remove_secrets.sh
+"s -ExecutionPolicy RemoteSigned)*"
