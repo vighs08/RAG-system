@@ -6,8 +6,14 @@ __pycache__/
 .venv/
 venv/
 
-# ChromaDB
+# ChromaDB / Vector DB
 data/vector_db_v2/
+data/vector_db/
+data/vector_db_backup_*/
+# Ignore extracted/cached PDF corpora (too large for repo)
+data/pdfs/
+uploads/
+
 
 # Videos
 *.mp4
